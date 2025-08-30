@@ -1,0 +1,11 @@
+E:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\bin\Debug\GRDrugHouse.DB.dll
+E:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\bin\Debug\GRDrugHouse.DB.pdb
+E:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.csproj.CoreCompileInputs.cache
+E:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.dll
+E:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.pdb
+G:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\bin\Debug\GRDrugHouse.DB.dll
+G:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\bin\Debug\GRDrugHouse.DB.pdb
+G:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.csproj.AssemblyReference.cache
+G:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.csproj.CoreCompileInputs.cache
+G:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.dll
+G:\mca\sem2\project\GRDrugHouse3tier\GRDrugHouse.DB\obj\Debug\GRDrugHouse.DB.pdb

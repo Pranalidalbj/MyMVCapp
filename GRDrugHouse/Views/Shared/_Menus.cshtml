@@ -1,0 +1,266 @@
+﻿@model List<GRDrugHouse.Domain.Menus>
+
+@{
+    Layout = null;
+}
+
+
+
+
+
+<ul>
+    @if (Model != null)
+    {
+        foreach (var mainMenuItem in Model)
+        {
+            var subMenuItem = Model.Where(m => m.ParentMenuId == mainMenuItem.MenuId);
+
+            if (subMenuItem.Count() > 0)
+            {
+
+                <li>
+                    <a class="has-arrow" href="javascript:void(0);" aria-expanded="false" >
+                        <i data-feather="@mainMenuItem.Icons"></i>
+                        <span class="nav-text">  @mainMenuItem.Title</span>
+                    </a>
+
+                    <ul aria-expanded="false">
+
+                        @foreach (var SubItem in subMenuItem)
+                        {
+                            <li>
+                                <a href="@SubItem.NewUrl">@SubItem.Title</a>
+                            </li>
+
+                        }
+                    </ul>
+                </li>
+
+            }
+            else
+            {
+                if (@mainMenuItem.ParentMenuId == 0)
+                {
+                    <li>
+                        <a href="@mainMenuItem.NewUrl" aria-expanded="false">
+                            <i data-feather="@mainMenuItem.Icons"></i>
+                            <span class="nav-text"> @mainMenuItem.Title</span>
+                        </a>
+                    </li>
+                 
+                }
+            }
+        }
+    }
+
+    <!--<li class="nav-label first">Master Entries</li>-->
+    <!-- <li><a href="index.html"><i class="icon icon-single-04"></i><span class="nav-text">Dashboard</span></a>
+    </li> -->
+    <!--<li>
+        <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-single-04"></i><span class="nav-text">Vendor Master</span>
+        </a>
+        <ul aria-expanded="false">
+            <li><a href="/VendorMaster/SupplierMaster">Supplier Master</a></li>
+            <li><a href="/VendorMaster/WorkOrderMaster">Work Order Master</a></li>
+        </ul>
+    </li>
+    <li>
+        <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-layers-3"></i><span class="nav-text">Product Master</span>
+        </a>
+        <ul aria-expanded="false">
+            <li><a href="/ProductMaster/PurchaseProduct">Purchase Product</a></li>
+            <li><a href="/ProductMaster/SalesProduct">Sales  Product</a></li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="/UnitMaster/Index" aria-expanded="false">
+            <i class="icon icon-globe-2"></i><span class="nav-text">Unit Master</span>
+        </a>
+    </li>
+    <li>
+        <a href="/PartyMaster/Index" aria-expanded="false">
+            <i class="icon icon-users-mm-2"></i><span class="nav-text">Party Master</span>
+        </a>
+    </li>
+
+
+
+
+
+
+    <li class="nav-label">Regular Entries</li>
+    <li>
+        <a href="/RegularEntries/PurchaseDetail" aria-expanded="false">
+            <i class="icon icon-app-store"></i><span class="nav-text">Purchase</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="/RegularEntries/SalesDetail" aria-expanded="false">
+            <i class="icon icon-chart-bar-33"></i><span class="nav-text">Sales</span>
+        </a>
+
+    </li>
+
+    <li class="nav-label">Account</li>
+    <li>
+        <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-plug"></i><span class="nav-text">Account</span>
+        </a>
+        <ul aria-expanded="false">
+            <li><a href="#">Account Head Master</a></li>
+            <li><a href="#">Account Master</a></li>
+            <li><a href="uc-noui-slider.html">Account Details</a></li>
+        </ul>
+    </li>
+    <li>
+        <a href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-plug"></i><span class="nav-text">Bank Master</span>
+        </a>
+
+    </li>
+
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-globe-2"></i><span class="nav-text">Receipt</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-globe-2"></i><span class="nav-text">Purchase Payment Outstanding</span>
+        </a>
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-globe-2"></i><span class="nav-text">Sales Received Outstanding</span>
+        </a>
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-globe-2"></i><span class="nav-text">Cheque Print</span>
+        </a>
+    </li>
+
+    <li class="nav-label">Report</li>
+    <li>
+        <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-layout-25"></i><span class="nav-text">Purchase</span>
+        </a>
+        <ul aria-expanded="false">
+            <li><a href="#">Purchase Details</a></li>
+            <li><a href="#">Purchase VendorWise Details</a></li>
+        </ul>
+    </li>
+    <li>
+        <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-layout-25"></i><span class="nav-text">Sales</span>
+        </a>
+        <ul aria-expanded="false">
+            <li><a href="#">Sales Details</a></li>
+            <li><a href="#">Sales Summary Customer Wise</a></li>
+            <li><a href="#">Sales Tax Details</a></li>
+        </ul>
+    </li>
+
+    <li class="nav-label">Purchase Order</li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-layout-25"></i><span class="nav-text">PurchaseOrder Issue</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-layout-25"></i><span class="nav-text">PurchaseOrder Issue Report</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-layout-25"></i><span class="nav-text">PurchaseOrder Pendency Report</span>
+        </a>
+
+    </li>
+
+    <li class="nav-label">Search</li>
+    <li>
+        <a class="has-arrow" href="javascript:void()" aria-expanded="false">
+            <i class="icon icon-layout-25"></i><span class="nav-text">Search on Sales</span>
+        </a>
+        <ul aria-expanded="false">
+            <li><a href="#">Search on Sales No</a></li>
+            <li><a href="#">Search on Sales DC No</a></li>
+        </ul>
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">Search on Purchase No</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">Search on Jo No</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">Search on Cheque No</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">Search on Vendor Invoice No</span>
+        </a>
+
+    </li>
+    <li class="nav-label">Add On</li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">KYC Form</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">Create User</span>
+        </a>
+
+    </li>
+    <li>
+        <a href="#" aria-expanded="false">
+            <i class="icon icon-single-copy-06"></i><span class="nav-text">Create User / Roles</span>
+        </a>
+
+    </li>-->
+</ul>
+
+@*<script>
+
+    $(document).ready(function () {
+        {
+            for (var nk = window.location,
+                o = $("ul#menu a").filter(function () {
+                    return this.href == nk;
+                })
+                    .addClass("mm-active") //  .addClass("mm-active")
+                    .parent()
+                    .addClass("mm-active"); ; //.addClass("mm-active");;
+            ) {
+                // console.log(o)
+                if (!o.is("li")) break;
+                o = o.parent()
+                    .addClass("mm-show") //.addClass("mm-show")
+                    .parent()
+                    .addClass("mm-active"); //.addClass("mm-active");;
+            }
+
+        }
+    });
+</script>*@

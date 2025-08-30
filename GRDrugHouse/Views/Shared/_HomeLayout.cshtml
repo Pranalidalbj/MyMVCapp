@@ -1,0 +1,132 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+
+    <!--jQuery library file -->
+    <script type="text/javascript"
+            src="https://code.jquery.com/jquery-3.5.1.js">
+    </script>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/images/Logo200.png">
+
+    <title>GR Drug House</title>
+    <!-- for-mobile-apps -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="keywords" content="GR Drug House" />
+    <script type="application/x-javascript">
+        addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+               function hideURLbar(){ window.scrollTo(0,1); } </script>
+    <!-- //for-mobile-apps -->
+    <link href="~/css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="~/css/style.css" rel="stylesheet" type="text/css" media="all" />
+    <!-- js -->
+    <script type="text/javascript" src="~/js/jquery-2.1.4.min.js"></script>
+    <!-- //js -->
+    <!--animate-->
+    <link href="~/css/animate.css" rel="stylesheet" type="text/css" media="all">
+    <script src="~/js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!--//end-animate-->
+    <link href="https://fonts.googleapis.com/css?family=Poiret+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lato:100,100i,300,300i,400,400i,700,700i,900,900i&display=swap" rel="stylesheet">
+    <!-- start-smoth-scrolling -->
+    <script type="text/javascript" src="~/js/move-top.js"></script>
+    <script type="text/javascript" src="~/js/easing.js"></script>
+    <script type="text/javascript">
+        jQuery(document).ready(function ($) {
+            $(".scroll").click(function (event) {
+                event.preventDefault();
+                $('html,body').animate({ scrollTop: $(this.hash).offset().top }, 1000);
+            });
+        });
+    </script>
+    <!-- start-smoth-scrolling -->
+    <script src="~/js/responsiveslides.min.js"></script>
+</head>
+<body>
+    <!-- header -->
+    <div class="header_w3l">
+        <div class="container">
+            <nav class="navbar navbar-default">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <img src="~/images/Logo200.png" style=" height: 58px;"/>
+                    @*<h1><a href="index.html">Clinical<span> Lab </span></a></h1>*@
+                </div>
+                <!-- top-nav -->
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li> @Html.ActionLink("Home", "Index", "Home", new { @class = "" }) </li>
+                        <li> @Html.ActionLink("About", "About", "Home") </li>
+                        @*<li> @Html.ActionLink("Services", "Codes", "Home") </li>*@
+                        <li> @Html.ActionLink("Contact us", "Contact", "Home") </li>
+                        @*<li> @Html.ActionLink("Login", "Login", "Auth") </li>
+                        <li> @Html.ActionLink("Register", "Register", "Auth") </li>*@
+                        @*<li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="codes.html">Short Codes</a></li>
+        <li><a href="treatments.html">Treatments</a></li>
+        <li><a href="contact.html">Contact</a></li>*@
+                    </ul>
+                    <div class="clearfix"> </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- header -->
+
+    <div>
+        @RenderBody()
+    </div>
+
+    <div class="contact_w3agile">
+        <div class="container">
+            <h2 class="title w3">Get In Touch</h2>
+            <div class="strip"></div>
+            <ul>
+                <li><a class="fb-icon1" href="#"></a></li>
+                <li><a class="fb-icon2" href="#"></a></li>
+                <li><a class="fb-icon3" href="#"></a></li>
+                <li><a class="fb-icon4" href="#"></a></li>
+                <li><a class="fb-icon5" href="#"></a></li>
+            </ul>
+            <form action="#" method="post">
+                <input type="text" value="Name" name="Name" onfocus="this.value='';" onblur="if (this.value == '') {this.value ='Name';}">
+                <input type="email" value="Email" name="Email" onfocus="this.value='';" onblur="if (this.value == '') {this.value ='Email';}">
+                <textarea name="Message" onfocus="this.value = '';" onblur="if (this.value == '') {this.value = 'Message';}" required="">Message</textarea>
+                <div class="con-form text-center">
+                    <input type="submit" value="Send">
+                </div>
+            </form>
+            <p class="agileinfo">&copy; 2025 GR Drug House . All rights reserved </p>
+        </div>
+    </div>
+    <!-- smooth scrolling -->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            /*
+                var defaults = {
+                containerID: 'toTop', // fading element id
+                containerHoverID: 'toTopHover', // fading element hover id
+                scrollSpeed: 1200,
+                easingType: 'linear'
+                };
+            */
+            $().UItoTop({ easingType: 'easeOutQuart' });
+        });
+    </script>
+    <a href="#" id="toTop" style="display: block;"> <span id="toTopHover" style="opacity: 1;"> </span></a>
+    <!-- //smooth scrolling -->
+    <script type="text/javascript" src="~/js/bootstrap-3.1.1.min.js"></script>
+</body>
+</html>

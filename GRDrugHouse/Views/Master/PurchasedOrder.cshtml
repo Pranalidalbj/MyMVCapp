@@ -1,0 +1,337 @@
+﻿@model List<GRDrugHouse.Domain.Master>
+@{
+    //ViewBag.Title = "Product";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<style>
+    #addData {
+        display: none;
+    }
+</style>
+
+<!-- Page Wrapper -->
+<div class="page-wrapper">
+    <div class="content container-fluid">
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="row align-items-center">
+                <div class="col">
+                    <h3 class="page-title">Purchased order</h3>
+                    <ul class="breadcrumb">
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Master</a>
+                        </li>
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Purchase Order</a>
+                        </li>
+                        <li class="breadcrumb-item active">Purchased Details</li>
+                    </ul>
+                </div>
+                <div class="col-auto" onclick="myFunction()">
+                    <a class="btn btn-primary me-1" id="change_text"> Purchased Product </a>
+                    @*<a class="btn btn-primary filter-btn" href="javascript:void(0);" id="filter_search">
+                            <i class="fas fa-filter"></i>
+                        </a>*@
+                </div>
+            </div>
+        </div>
+        <!-- /Page Header -->
+        <!-- Search Filter -->
+        @*<div id="filter_inputs" class="card filter-card">
+                <div class="card-body pb-0">
+                    <div class="row">
+                        <div class="col-sm-6 col-md-3">
+                            <div class="form-group">
+                                <label>Name</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="form-group">
+                                <label>Quantity</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-md-3">
+                            <div class="form-group">
+                                <label>Price</label>
+                                <input type="text" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>*@
+        <!-- /Search Filter -->
+
+
+        <div id="addData">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title"></h4>
+                            <form action="#">
+                                <div class="row">
+                                    @*<div class="form-group">
+                                            <label>Product id</label>
+                                            <input type="text" name="productid" id="productid" class="form-control" disabled>
+                                        </div>*@
+
+                                    <div class="form-group col-md-4">
+                                        <label>Product Purchased</label>
+                                        @*<select class="form-control" name="ppurch" id="ppurch">
+                                                <option value="">--Select--</option>
+                                            </select>*@
+                                        @Html.DropDownList("ddlPurch", (IEnumerable<SelectListItem>)ViewBag.ProductList, null, new { @class = "form-control", @onChange = "FetchCategory()" })
+                                    </div>
+
+                                    <div class="form-group col-md-6">
+                                        <label for="ctype">category</label>
+                                        @*<select class="form-control" name="ctype" id="ctype">
+                                                <option value="">--Select--</option>
+                                            </select>*@
+                                        <input type="text" name="ctype" id="ctype" class="form-control">
+
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="form-group col-md-3">
+                                        <label>Quantity</label>
+                                        <input type="text" name="quant" id="quant" class="form-control">
+                                    </div>
+                                    <div class="form-group col-md-3">
+                                        <label>Price</label>
+                                        <input type="text" name="price" id="price" class="form-control">
+                                    </div>
+
+                                </div>
+                                <div class="row">
+                                    <div class="text-end mt-4">
+                                        <input type="hidden" id="hdnproductid" name="id" value="0" />
+                                        <button type="submit" class="btn btn-primary" onclick="addPurchasedProduct()">Add Purchased Product</button>
+                                    </div>
+
+                                </div>
+
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="listData">
+            <div class="row">
+                <div class="col-sm-12">
+
+                    <div class="card card-table">
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-center table-hover datatable">
+                                    <thead class="thead-light">
+                                        <tr>
+                                            <th>Srno.</th>
+                                            <th>Purchased Product</th>
+                                            <th>Qty</th>
+                                            <th>Price</th>
+                                            <th class="text-end">Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            <tr>
+                                                @*<td>
+                                                        <h2 class="table-avatar">
+                                                            <a href="" class="avatar avatar-sm me-2"><img class="avatar-img rounded-circle" src="~/assets/img/profiles/avatar-02.jpg" alt="User Image"></a>
+                                                            <a href="">Brian Johnson <span>9876543210</span></a>
+                                                        </h2>
+                                                    </td>*@
+                                                <td>@item.PurchProdId</td>
+                                                <td>@item.PurchProd</td>
+                                                <td>@item.qty</td>
+                                                <td>@item.Price</td>
+                                                @*<td><span class="badge badge-pill bg-success-light">Active</span></td>*@
+                                                <td class="text-end">
+                                                    <a onclick="FecthAllDetail('@item.ProdId', '@item.ProdName')" class="btn btn-sm btn-white text-success me-2"><i class="far fa-edit me-1"></i> Edit</a>
+                                                    @*<a onclick="deleteDetailsbyId('@item.ProdId', '@item.ProdName')" class="btn btn-sm btn-white text-danger me-2"><i class="far fa-trash-alt me-1"></i>Delete</a>*@
+                                                </td>
+                                            </tr>
+                                        }
+
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /Page Wrapper -->
+
+<script>
+
+    $(document).ready(function () {
+        //debugger;
+        //getSelectCompany();
+        //getSelectCategory();
+        //getSelectUOM();
+    });
+
+
+
+    function myFunction() {
+        //debugger;
+        if (document.getElementById('addData')) {
+            if (document.getElementById('addData').style.display == 'block') {
+                document.getElementById('addData').style.display = 'none';
+                document.getElementById('listData').style.display = 'block';
+                document.getElementById('change_text').innerHTML = "Add Purchased Product";
+
+            }
+            else {
+                document.getElementById('addData').style.display = 'block';
+                document.getElementById('listData').style.display = 'none';
+                document.getElementById('change_text').innerHTML = "Show PurchasedProduct List";
+            }
+        }
+    }
+
+    function addPurchasedProduct() {
+        debugger;
+        var compmasterid = document.getElementById('hdnproductid').value;
+
+        var comp_master = new Object();
+        comp_master.PurchProdId = compmasterid;
+        comp_master.PurchProd = $("#ddlPurch option:selected").text();
+        comp_master.typeid = $("#pcomp").val();
+        comp_master.type = $("#ctype").val();
+        comp_master.qty = $("#quant").val();
+        comp_master.Price = $("#price").val();
+
+        var data = JSON.stringify({
+            compMaster: comp_master
+        });
+
+        return $.ajax({
+            contentType: 'application/json; charset=utf-8',
+            dataType: 'json',
+            type: 'POST',
+            url: '/Master/AddPurchasedOrder/',
+            data: data,
+            success: function (result) {
+                if (result == 'SUCCESS') {
+                    alert("Added Successfully!!");
+                    //swal({
+                    //    title: "Good Job!",
+                    //    text: "click",
+                    //    icon: "success",
+                    //    button: "okay!"
+                    //});
+                    location.href = '/Master/PurchasedOrder/';
+                }
+                else {
+                    alert("Save Failed!");
+                }
+            },
+            error: function () {
+                alert("Error!!!");
+            }
+        });
+
+    }
+
+    function FecthAllDetail(id, Name) {
+        document.getElementById('addData').style.display = 'block';
+        document.getElementById('listData').style.display = 'none';
+        document.getElementById('change_text').innerHTML = 'Show Product List';
+
+        $('#productid').val(id);
+        $('#ddlPurch').val(Name);
+        $('#hdnproductid').val(id);
+
+    }
+
+    function deleteDetailsbyId(id, Name) {
+        debugger;
+        var objProduct = {
+            PurchProdId: id,
+            PurchProd: Name
+        };
+
+
+        //objCompany.DescriptionId = $('#hdnproductid').val(id);
+        //objCompany.DescriptionName = $('#productName').val(Name);
+
+        var data = JSON.stringify({
+            deleteById: objProduct
+        });
+
+        return $.ajax({
+            contentType: 'application/json; charset=utf-8',
+            dataType: 'json',
+            data: data,
+            type: 'POST',
+            url: '/Master/DeleteProduct/',
+            success: function (result) {
+                if (result == 'SUCCESS') {
+                    alert("Deleted Successfully!!")
+                    location.href = '/Master/Product/';
+                }
+            },
+            error: function () {
+                alert("Error...");
+            }
+        });
+    }
+
+
+    function FetchCategory() {
+        //debugger;
+        var prod = $("#ddlPurch option:selected").val();
+
+        var result = '"' + prod + '"';
+
+        $.ajax({
+            //url: '/Master/getSelectProduct/',
+            url: '/Master/getProductCategory/',
+            //dataType: 'JSON',
+            data: '{ID: ' + result + '}',
+            type: 'POST',
+            cache: false,
+            contentType: 'application/json; charset=utf-8',
+            success: function (data) {
+
+                $('#ctype').val(data.ItemName);
+
+
+            }
+        
+        });
+    }
+
+    //function getCategoryType(){
+    //    $.ajax({
+    //        url:'/Master/getSelectCategory/',
+    //        dataType:"JSON",
+    //        type:'GET',
+    //        success: function (data) {
+    //            $("#cat").empty();
+    //            for (var i = 0; i < data.length; i++) {
+    //                $("#cat").append('<option value="' + data[i].ID + '">' + data[i].Name + '</option>');
+    //            }
+    //        },
+    //        error: function () {
+    //            alert("Error..........");
+    //        }
+
+    //    });
+    //}
+
+
+
+</script>

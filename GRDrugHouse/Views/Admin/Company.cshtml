@@ -1,0 +1,264 @@
+﻿@model List<GRDrugHouse.Domain.Company>
+@{
+    //ViewBag.Title = "Company";
+    Layout = "~/Views/Shared/_DashboardLayout.cshtml";
+}
+
+<style>
+    #addData {
+        display: none;
+    }
+</style>
+
+<!-- Page Wrapper -->
+<div class="page-wrapper">
+    <div class="content container-fluid">
+
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="row align-items-center">
+                <div class="col">
+                    <h3 class="page-title">Medicine Company</h3>
+                    <ul class="breadcrumb">
+                        <li class="breadcrumb-item">
+                            <a href="index.html">Dashboard</a>
+                        </li>
+                        <li class="breadcrumb-item active">Company</li>
+                    </ul>
+                </div>
+                <div class="col-auto" onclick="myFunction()">
+                    <a class="btn btn-primary me-1" id="change_text"> Add Company </a>
+                    @*<a class="btn btn-primary filter-btn" href="javascript:void(0);" id="filter_search">
+                            <i class="fas fa-filter"></i>
+                        </a>*@
+                </div>
+            </div>
+        </div>
+        <!-- /Page Header -->
+        <!-- Search Filter -->
+        <div id="filter_inputs" class="card filter-card">
+            <div class="card-body pb-0">
+                <div class="row">
+                    <div class="col-sm-6 col-md-3">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-3">
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-3">
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="text" class="form-control">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Search Filter -->
+
+
+        <div id="addData">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <h4 class="card-title">Basic Info</h4>
+                            <form action="#">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label>Company id</label>
+                                            <input type="text" name="compid" id="compid" class="form-control" disabled>
+                                        </div> 
+                                        <div class="form-group">
+                                            <label>Company Name</label>
+                                            <input type="text" name="compName" id="compName" class="form-control">
+                                        </div>
+                                        @*<div class="form-group">
+                                                <label>Address</label>
+                                                <textarea type="text" class="form-control"></textarea>
+                                            </div>*@
+                                    </div>
+                                    @*<div class="col-md-6">
+                                            <div class="form-group">
+                                                <label>Person Name</label>
+                                                <input type="text" class="form-control">
+                                            </div>
+                                            <div class="form-group">
+                                                <label>Phone</label>
+                                                <input type="text" class="form-control">
+                                            </div>
+
+                                        </div>*@
+                                    <div class="text-end mt-4">
+                                        <input type="hidden" id="hdncompid" name="id" value="0" />
+                                        <button type="submit" class="btn btn-primary" onclick="addCompany()">Add Company</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="listData">
+            <div class="row">
+                <div class="col-sm-12">
+
+                    <div class="card card-table">
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-center table-hover datatable">
+                                    <thead class="thead-light">
+                                        <tr>
+                                            <th>Srno.</th>
+                                            <th>Company Name</th>
+                                            @*<th>Contact</th>*@
+                                            @*<th>Email</th>*@
+                                            @*<th>Status</th>*@
+                                            <th class="text-end">Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            <tr>
+                                                @*<td>
+                                                        <h2 class="table-avatar">
+                                                            <a href="" class="avatar avatar-sm me-2"><img class="avatar-img rounded-circle" src="~/assets/img/profiles/avatar-02.jpg" alt="User Image"></a>
+                                                            <a href="">Brian Johnson <span>9876543210</span></a>
+                                                        </h2>
+                                                    </td>*@
+                                                <td>@item.DescriptionId</td>
+                                                <td>@item.DescriptionName</td>
+                                                @*<td>$295</td>
+                                                    <td>16 Nov 2020</td>*@
+                                                @*<td><span class="badge badge-pill bg-success-light">Active</span></td>*@
+                                                <td class="text-end">
+                                                    <a onclick="FecthAllDetail('@item.DescriptionId', '@item.DescriptionName')" class="btn btn-sm btn-white text-success me-2"><i class="far fa-edit me-1"></i> Edit</a>
+                                                    <a onclick="deleteDetailsbyId('@item.DescriptionId', '@item.DescriptionName')" class="btn btn-sm btn-white text-danger me-2"><i class="far fa-trash-alt me-1"></i>Delete</a>
+                                                </td>
+                                            </tr>
+                                        }
+
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- /Page Wrapper -->
+
+<script>
+    function myFunction() {
+        //debugger;
+        if (document.getElementById('addData')) {
+            if (document.getElementById('addData').style.display == 'block') {
+                document.getElementById('addData').style.display = 'none';
+                document.getElementById('listData').style.display = 'block';
+                document.getElementById('change_text').innerHTML = "Add Company";
+
+            }
+            else {
+                document.getElementById('addData').style.display = 'block';
+                document.getElementById('listData').style.display = 'none';
+                document.getElementById('change_text').innerHTML     = "Show Company List";
+            }
+        }
+    }
+
+    function addCompany() {
+        debugger;
+        var compmasterid = document.getElementById('hdncompid').value;
+
+        var comp_master = new Object();
+        comp_master.DescriptionId = compmasterid;
+        comp_master.DescriptionName = $("#compName").val();
+
+        var data = JSON.stringify({
+            compMaster: comp_master
+        });
+
+        return $.ajax({
+            contentType: 'application/json; charset=utf-8',
+            dataType: 'json',
+            type: 'POST',
+            url: '/Admin/AddCompany/',
+            data: data,
+            success: function (result) {
+                if (result == 'SUCCESS') {
+                    alert("Added Successfully!!")
+                    swal({
+                        title: "Good Job!",
+                        text: "click",
+                        icon: "success",
+                        button: "okay!"
+                    });
+                    NavigateUrl('/Admin/Company/')
+                }
+                else {
+                    alert("Save Failed!");
+                }
+            },
+            error: function () {
+                alert("Error!!!");
+            }
+        });
+
+    }
+
+    function FecthAllDetail(id, Name) {
+        document.getElementById('addData').style.display = 'block';
+        document.getElementById('listData').style.display = 'none';
+        document.getElementById('change_text').innerHTML = 'Show Company List';
+
+        $('#compid').val(id);
+        $('#compName').val(Name);
+        $('#hdncompid').val(id);
+
+    }
+
+    function deleteDetailsbyId(id, Name) {
+        debugger;
+        var objCompany = {
+            DescriptionId: id,
+            DescriptionName: Name
+        };
+
+
+        //objCompany.DescriptionId = $('#hdncompid').val(id);
+        //objCompany.DescriptionName = $('#compName').val(Name);
+
+        var data = JSON.stringify({
+            deleteById: objCompany
+        });
+
+        return $.ajax({
+            contentType: 'application/json; charset=utf-8',
+            dataType: 'json',
+            data: data,
+            type: 'POST',
+            url: '/Admin/DeleteCompany/',
+            success: function (result) {
+                if (result == 'SUCCESS') {
+                    alert("Deleted Successfully!!")
+                    location.href = '/Admin/Company/';
+                }
+            },
+            error: function () {
+                alert("Error...");
+            }
+        });
+    }
+
+</script>

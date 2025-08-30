@@ -1,0 +1,191 @@
+﻿
+@{
+    ViewBag.Title = "Register";
+    Layout = "~/Views/Shared/_LoginPage.cshtml";
+}
+
+<!-- Main Wrapper -->
+<div class="main-wrapper login-body">
+
+    <div class="login-wrapper">
+        <div class="container">
+            <img class="img-fluid logo-dark mb-2" src="~/images/Logo200.png" alt="Logo">
+
+            <div class="loginbox">
+                <div class="login-right">
+                    <div class="login-right-wrap">
+                        <h1>Register</h1>
+                        <label id="msg" color="red"></label><br />
+                        <p class="account-subtitle"></p>
+                        @*@using (Html.BeginForm("Register", "Home", FormMethod.Post))
+        {*@
+                        <!-- Form -->
+                        <div class="form-group">
+                            @*<label class="form-control-label">Name</label>*@
+                            Enter Name: <input class= "form-control" type="text" id="uname" placeholder="Full Name...." required />
+                        </div>
+                        <div class="form-group">
+                            @*<label class="form-control-label">Email Address</label>*@
+                            Enter Email: <input type="text" class= "form-control" id="email" placeholder="Email Address...." required />
+                        </div>
+                        <div class="form-group">
+                            @*<label class="form-control-label">Email Address</label>*@
+                            Enter Mobile: <input type="text" class= "form-control" id="mobile" placeholder="Mobile Number...." required />
+                        </div>
+                        <div class="form-group">
+                            @*<label class="form-control-label">Password</label>*@
+                            Enter Password: <input type="password" class= "form-control" id="upass" placeholder="New Password...." required />
+                        </div>
+                        <div class="form-group">
+                            <label class="form-control-label">Confirm Password</label>
+                            <input class="form-control" type="password" placeholder="Confirm Password....">
+                        </div>
+                        <div class="form-group mb-0">
+                            <input type="submit" id="btnLogin" class="btn btn-lg btn-block btn-primary w-100" value="Register" onclick="btnUserRegister()">
+                        </div>
+
+                        @*}*@
+                        <!-- /Form -->
+                        <!--<div class="login-or">
+        <span class="or-line"></span>
+        <span class="span-or">or</span>
+    </div>-->
+                        <!-- Social Login -->
+                        <!--<div class="social-login">
+        <span>Register with</span>
+        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a><a href="#" class="google"><i class="fab fa-google"></i></a>
+    </div>-->
+                        <!-- /Social Login -->
+                        <div class="text-center dont-have">Already have an account? <a href="/Auth/Login">Login</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<script>
+        function btnUserRegister() {
+            debugger;
+            $("#btnLogin").val("Please Wait....");
+
+            var usr = new Object();
+            usr.UserName = $("#uname").val();
+            usr.UserPass = $("#upass").val();
+            usr.Email = $("#email").val();
+            usr.Mobile = $("#mobile").val();
+
+            var data = JSON.stringify({
+                loginModel: usr
+            });
+            debugger;
+            $.ajax({
+                contentType: 'application/json, charset=stf-8',
+                dataType: 'json',
+                type: 'POST',
+                url: '/Auth/Register',
+                data: data,
+                success: function (response) {
+                    debugger;
+                    if (response == 'SUCCESS') {
+                        location.href = '@Url.Action("Login", "Auth")';
+                        alert("User Added Succesfully....")
+                    }
+                    else {
+                        alert("Register Failed..");
+                    }
+                },
+                error: function (response) {
+                    alert("error :" + response)
+                }
+            });
+        }
+</script>
+
+<!-- /Main Wrapper -->
+<!--<!DOCTYPE html>
+
+<html>
+<head>
+
+    <meta name="viewport" content="width=device-width" />
+    <title>Register</title>
+</head>
+<body>
+    <div class="text-body-secondary">
+        <div class="container">
+            <h1>Register</h1><br />
+            <label id="msg" color="red"></label><br />
+            <div>
+                Enter Name: <input type="text" id="uname" placeholder="Enter Name...." required />
+            </div>
+            <div>
+                Enter Email: <input type="text" id="email" placeholder="Enter Email...." required />
+            </div>
+            <div>
+                Enter Mobile: <input type="text" id="mobile" placeholder="Enter Mobile...." required />
+            </div>
+            <div>
+                Enter New Password: <input type="password" id="upass" placeholder="Enter New Password...." required />
+            </div>
+            <div>
+                <input type="submit" id="btnLogin" value="Register" onclick="btnUserRegister()" >
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function btnUserRegister() {
+            debugger;
+            $("#btnLogin").val("Please Wait....");
+
+            var usr = new Object();
+            usr.UserName = $("#uname").val();
+            usr.UserPass = $("#upass").val();
+            usr.Email = $("#email").val();
+            usr.Mobile = $("#mobile").val();
+
+            var data = JSON.stringify({
+                loginModel: usr
+            });
+            debugger;
+            $.ajax({
+                contentType: 'application/json, charset=stf-8',
+                dataType: 'json',
+                type: 'POST',
+                url: '/Auth/Register',
+                data: data,
+                success: function (response) {
+                    debugger;
+                    if (response = 'SUCCESS') {
+                        location.href = '@Url.Action("Index", "Auth")';
+                        alert("User Added Succesfully....")
+                    }
+                    else {
+                        alert("Login Failed..");
+                    }
+                },
+                error: function (response) {
+                    alert("error :" + response)
+                }
+            });
+        }
+    </script>
+    ***********************************-->
+<!-- Required vendors -->
+<!-- Required vendors -->-->
+<!--@*<script src="~/js/quixnav-init.js"></script>
+<script src="~/js/custom.min.js"></script>*@-->
+<!--<!-- Jquery Validation -->
+<!-- Form validate init -->
+<!--<script src="~/js/plugins-init/jquery.validate-init.js"></script>-->
+<!-- Datatable -->
+<!--<script src="~/js/plugins-init/datatables.init.js"></script>-->-->
+
+<!--@*@Scripts.Render("~/bundles/jquery")
+        @Scripts.Render("~/bundles/bootstrap")
+        @RenderSection("scripts", required: false)*@
+
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</body>
+</html>-->

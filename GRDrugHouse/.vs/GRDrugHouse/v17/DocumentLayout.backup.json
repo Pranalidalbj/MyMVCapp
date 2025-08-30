@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\views\\shared\\_loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:views\\shared\\_loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665A3ABE-56FC-445E-B4E5-281588431149}|..\\GRDrugHouse.BL\\GRDrugHouse.BL.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse.bl\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665A3ABE-56FC-445E-B4E5-281588431149}|..\\GRDrugHouse.BL\\GRDrugHouse.BL.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse.bl\\companyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665A3ABE-56FC-445E-B4E5-281588431149}|..\\GRDrugHouse.BL\\GRDrugHouse.BL.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse.bl\\masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665A3ABE-56FC-445E-B4E5-281588431149}|..\\GRDrugHouse.BL\\GRDrugHouse.BL.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse.bl\\displayrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\controllers\\displaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:controllers\\displaycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|g:\\mca\\sem2\\project\\grdrughouse3tier\\grdrughouse\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\views\\shared\\_homelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:views\\shared\\_homelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3E205495-3B96-4CF6-A9C8-35A9A3FE876F}|GRDrugHouse.csproj|solutionrelative:css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_LoginPage.cshtml",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Shared\\_LoginPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPage.cshtml",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Shared\\_LoginPage.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPage.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T17:46:38.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Register.cshtml",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T12:16:11.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:05:49.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-30T07:49:57.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-30T06:59:18.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "..\\GRDrugHouse.BL\\AuthRepository.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\AuthRepository.cs",
+              "RelativeToolTip": "..\\GRDrugHouse.BL\\AuthRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:06:15.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompanyRepository.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\CompanyRepository.cs",
+              "RelativeDocumentMoniker": "..\\GRDrugHouse.BL\\CompanyRepository.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\CompanyRepository.cs",
+              "RelativeToolTip": "..\\GRDrugHouse.BL\\CompanyRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:09:30.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MasterRepository.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\MasterRepository.cs",
+              "RelativeDocumentMoniker": "..\\GRDrugHouse.BL\\MasterRepository.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\MasterRepository.cs",
+              "RelativeToolTip": "..\\GRDrugHouse.BL\\MasterRepository.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAQwHEBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:09:46.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DisplayRepository.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\DisplayRepository.cs",
+              "RelativeDocumentMoniker": "..\\GRDrugHouse.BL\\DisplayRepository.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse.BL\\DisplayRepository.cs",
+              "RelativeToolTip": "..\\GRDrugHouse.BL\\DisplayRepository.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T06:09:33.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DisplayController.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Controllers\\DisplayController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DisplayController.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Controllers\\DisplayController.cs",
+              "RelativeToolTip": "Controllers\\DisplayController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T05:47:25.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MasterController.cs",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Controllers\\MasterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MasterController.cs",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Controllers\\MasterController.cs",
+              "RelativeToolTip": "Controllers\\MasterController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T05:45:09.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAmwHcAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T15:15:08.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T14:58:18.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "style.css",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\css\\style.css",
+              "RelativeDocumentMoniker": "css\\style.css",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\css\\style.css",
+              "RelativeToolTip": "css\\style.css",
+              "ViewState": "AgIAAEIBAAAAAAAAAAAowFcBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-30T14:28:36.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_HomeLayout.cshtml",
+              "DocumentMoniker": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Shared\\_HomeLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_HomeLayout.cshtml",
+              "ToolTip": "G:\\mca\\sem2\\project\\GRDrugHouse3tier\\GRDrugHouse\\Views\\Shared\\_HomeLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_HomeLayout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAmwEcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-30T15:23:03.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

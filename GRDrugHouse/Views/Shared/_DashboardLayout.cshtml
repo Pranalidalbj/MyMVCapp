@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+    <title>@ViewBag.Title</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/images/Logo200.png">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="~/assets/css/bootstrap.min.css">
+
+    <!-- Fontawesome CSS -->
+    <link rel="stylesheet" href="~/assets/plugins/fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="~/assets/plugins/fontawesome/css/all.min.css">
+
+    <!--jQuery library file -->
+    <script type="text/javascript"
+            src="https://code.jquery.com/jquery-3.5.1.js">
+    </script>
+
+    <!-- Datatables CSS -->
+    <link rel="stylesheet" href="~/assets/plugins/datatables/datatables.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="~/assets/css/style.css">
+</head>
+<body class="nk-body bg-lighter npc-default has-sidebar no-touch nk-nio-theme">
+
+    <!-- Header -->
+    <div class="header header-one">
+
+        <!-- Logo -->
+        <div class="header-left header-left-one">
+            <a href="index.html" class="logo">
+                <img src="~/images/Logo200.png" alt="Logo">
+            </a>
+            <a href="index.html" class="white-logo">
+                <img src="~/assets/img/logo-white.png" alt="Logo">
+            </a>
+            <a href="index.html" class="logo logo-small">
+                <img src="~/images/Logo200.png" alt="Logo" width="30" height="30">
+            </a>
+        </div>
+        <!-- /Logo -->
+        <!-- Sidebar Toggle -->
+        <a href="javascript:void(0);" id="toggle_btn">
+            <i class="fas fa-bars"></i>
+        </a>
+        <!-- /Sidebar Toggle -->
+        <!-- Mobile Menu Toggle -->
+        <a class="mobile_btn" id="mobile_btn">
+            <i class="fas fa-bars"></i>
+        </a>
+        <!-- /Mobile Menu Toggle -->
+        <!-- Header Menu -->
+        <ul class="nav nav-tabs user-menu">
+
+            <!-- User Menu -->
+            <li class="nav-item dropdown has-arrow main-drop">
+                <a href="#" class="dropdown-toggle nav-link" data-bs-toggle="dropdown">
+                    <span class="user-img">
+                        <img src="~/assets/img/profiles/avatar-01.jpg" alt="">
+                        <span class="status online"></span>
+                    </span>
+                    <span>Admin</span>
+                </a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" href=""><i data-feather="user" class="me-1"></i> Profile</a>
+                    <a class="dropdown-item" href=""><i data-feather="log-out" class="me-1"></i> Logout</a>
+                </div>
+            </li>
+            <!-- /User Menu -->
+
+        </ul>
+        <!-- /Header Menu -->
+
+    </div>
+    <!-- /Header -->
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-inner slimscroll">
+            <div id="sidebar-menu" class="sidebar-menu">
+                @Html.Action("Menus", "Auth")
+                <!--<ul>
+                    <li class="menu-title"><span>Main</span></li>
+                    <li class="active">
+                        <a href="~/"><i data-feather="home"></i> <span>Dashboard</span></a>
+                    </li>
+                    <li>
+                        <a href="Company"><i data-feather="users"></i> <span>Medicine Company</span></a>
+                    </li>
+                    <li>
+                        <a href="Supplier"><i data-feather="file-text"></i> <span>Supplier</span></a>
+                    </li>
+                    <li>
+                        <a href="Medicines"><i data-feather="file-text"></i> <span>Medicines</span></a>
+                    </li>
+                    <li>
+                        <a href="~/"><i data-feather="file-text"></i> <span>Purchase</span></a>
+                    </li>
+                    <li>
+                        <a href="~/"><i data-feather="file-text"></i> <span>Order</span></a>
+                    </li>
+                    <li>
+                        <a href="~/"><i data-feather="file-text"></i> <span>Reports</span></a>
+                    </li>-->
+                    @*<li class="submenu">
+                            <a href="#"><i data-feather="clipboard"></i> <span> Invoices</span> <span class="menu-arrow"></span></a>
+                            <ul>
+                                <li><a href="invoices.html">Invoices List</a></li>
+                                <li><a href="invoice-grid.html">Invoices Grid</a></li>
+                                <li><a href="invoice-grid-two.html">Invoices Grid 2</a></li>
+                                <li><a href="add-invoice.html">Add Invoices</a></li>
+                                <li><a href="edit-invoice.html">Edit Invoices</a></li>
+                                <li><a href="view-invoice.html">Invoices Details</a></li>
+                                <li><a href="view-invoice-two.html">Invoices Details 2</a></li>
+                                <li><a href="invoices-settings.html">Invoices Settings</a></li>
+                            </ul>
+                        </li>*@
+
+                <!--</ul>-->
+            </div>
+        </div>
+    </div>
+    <!-- /Sidebar -->
+    <!-- Main Wrapper -->
+    <div>
+        @RenderBody()
+    </div>
+    <!-- /Main Wrapper -->
+    <!-- jQuery -->
+    @*<script src="~/assets/js/jquery-3.6.0.min.js"></script>*@
+
+    <!-- Bootstrap Core JS -->
+    <script src="~/assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Feather Icon JS -->
+    <script src="~/assets/js/feather.min.js"></script>
+
+    <!-- Slimscroll JS -->
+    <script src="~/assets/plugins/slimscroll/jquery.slimscroll.min.js"></script>
+
+    <!-- Datatables JS -->
+    <script src="~/assets/plugins/datatables/jquery.dataTables.min.js"></script>
+    <script src="~/assets/plugins/datatables/datatables.min.js"></script>
+
+    <!-- Chart JS -->
+    <script src="~/assets/plugins/apexchart/apexcharts.min.js"></script>
+    <script src="~/assets/plugins/apexchart/chart-data.js"></script>
+
+    <!-- Custom JS -->
+    <script src="~/assets/js/script.js"></script>
+
+
+
+</body>
+</html>
